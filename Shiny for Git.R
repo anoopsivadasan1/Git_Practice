@@ -6,7 +6,7 @@ ui <- fluidPage(
 )
 
 server <- function(input, output) {
-  output$msg <- renderText("Welcome to Shiny")
+  output$msg <- renderText("Welcome to Shiny Application")
 }
 
 shinyApp(ui, server)
